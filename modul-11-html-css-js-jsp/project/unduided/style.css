@@ -1,0 +1,61 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #939393;
+    margin: 30px;
+}
+
+h1 {
+    text-align: center;
+    color: #ffffff;
+}
+
+h2, h3 {
+    color: #e2d6d6;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    background-color: rgb(162, 162, 162);
+}
+
+th {
+    background-color: #FFD700;
+    color: black;
+    padding: 12px;
+}
+
+td {
+    border: 1px solid #000000;
+    padding: 12px;
+    text-align: center;
+}
+
+#model-terbaik {
+    background-color: lightgreen;
+    font-weight: bold;
+}
+
+.terbaik {
+    background-color: yellow;
+    font-style: italic;
+}
+
+.form-container {
+    background-color: #e0e0e0;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+
+input, select {
+    margin-top: 8px;
+    padding: 8px;
+}
+
+button {
+    padding: 8px 15px;
+    cursor: pointer;
+}
