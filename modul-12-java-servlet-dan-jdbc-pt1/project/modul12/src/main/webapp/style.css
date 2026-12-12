@@ -1,0 +1,56 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 11 Dec 2026, 23.54.13
+    Author     : ACER
+*/
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    margin: 20px;
+}
+
+.container {
+    background-color: #ffffff;
+    padding: 20px;
+    border: 1px solid #cccccc;
+    max-width: 700px;
+    margin: auto;
+}
+
+h1 {
+    color: #2F3CDF;
+    text-align: center;
+}
+
+h2 {
+    color: #333333;
+    border-bottom: 1px solid #dddddd;
+    padding-bottom: 5px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 15px;
+}
+
+th, td {
+    padding: 8px;
+    text-align: center;
+}
+
+th {
+    background-color: lightblue;
+}
+
+#output-js {
+    margin-top: 15px;
+    padding: 10px;
+    background-color: lightgrey;
+    font-weight: bold;
+}
+

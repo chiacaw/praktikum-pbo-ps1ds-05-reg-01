@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Praktikum Modul 12 - Web & Servlet</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Praktikum Pemrograman Web (HTML, CSS, JS, Servlet)</h1>
+        <p>Referensi: <a href="https://www.google.co.id" target="_blank">Visit Google</a></p>
+
+        <h2>1. List Properti</h2>
+        <ol type="1">
+            <li>Indoor
+                <ul type="circle">
+                    <li>Sofa</li>
+                    <li>Tanaman Hias</li>
+                </ul>
+            </li>
+            <li>Outdoor
+                <ol type="A">
+                    <li>Payung Pantai</li>
+                    <li>Kursi Taman</li>
+                </ol>
+            </li>
+        </ol>
+
+        <h2>2. Tabel Data (Colspan & Rowspan)</h2>
+        <table border="1">
+            <tr>
+                <th rowspan="2">Nama Lengkap</th>
+                <th colspan="2">Gelar Pendidikan</th>
+                <th rowspan="2">Umur</th>
+            </tr>
+            <tr>
+                <th>Sarjana</th>
+                <th>Magister</th>
+            </tr>
+            <tr>
+                <td>Budi</td>
+                <td>S.Kom</td>
+                <td>M.Sc</td>
+                <td>35</td>
+            </tr>
+            <tr>
+                <td>Andi</td>
+                <td>S.SiKom</td>
+                <td>M.T</td>
+                <td>52</td>
+            </tr>
+        </table>
+
+        <h2>3. Form Pendaftaran (Kirim ke Servlet)</h2>
+        <form action="ProsesServlet" method="POST">
+            <label for="nama">Nama:</label><br>
+            <input type="text" id="nama" name="nama_input" placeholder="Masukkan nama lengkap" required><br><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email_input" placeholder="Masukkan email" required><br><br>
+
+            <label>Jenis Kelamin:</label><br>
+            <input type="radio" id="pria" name="jk_input" value="Pria" checked>
+            <label for="pria">Pria</label>
+            <input type="radio" id="wanita" name="jk_input" value="Wanita">
+            <label for="wanita">Wanita</label><br><br>
+
+            <label for="jp">Jenjang Pendidikan:</label><br>
+            <select id="jp" name="jp_input">
+                <option value="D3">Tamat D3</option>
+                <option value="S1" selected>Tamat S1</option>
+                <option value="S2">Tamat S2</option>
+            </select><br><br>
+
+            <label for="saran">Kritik & Saran:</label><br>
+            <textarea id="saran" name="kritik_saran" rows="3" placeholder="Tulis pesan..."></textarea><br><br>
+
+            <button type="submit">Submit ke Servlet</button>
+            <button type="button" onclick="tampilkanRingkasan()">Cek via JavaScript</button>
+        </form>
+
+        <div id="output-js"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
